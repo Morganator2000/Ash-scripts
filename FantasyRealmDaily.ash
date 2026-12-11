@@ -11,6 +11,8 @@
 # TODO sometimes it is appropriate to use a custom combat script rather than forcing attack.
 #TODO: fix throw_things() to account for when combat items are missing.
 #TODO: free adventures (from stuff like breathitin) break this script.
+# TODO: there should be a way of checking progress, instead of always going to the beginning. That way if something goes wrong
+# (like not restoring mp) then it's an easy fix for the user and they can re-run the script.
 
 string throw_things(int round, monster opp, string text){
     if(round == 1) {

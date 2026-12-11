@@ -43,6 +43,7 @@ string combat_run_away(int round, monster enemy, string text){
     # tennis ball
     else if (item_amount($item[tennis ball]) >= 1) {return "item tennis ball";}
     # CLEESH to not consume an adventure
+    # TODO okay so for some reason this script tries to cleesh the amphibian. I need to adjust this part of the script to account for this.
     else if (combat_skill_available($skill[CLEESH])) {return "skill CLEESH"; "attack with weapon";}
     # abort if there are no runaway options
     else {return abort("You have no way of running away for free.");}
@@ -66,9 +67,10 @@ void main (int turnsToAdventure) {
     int ml_removed = 0;
 
     # If you enter a number greater than your current adventures, it will use all of them.
-    print("You don't have that many adventures. Adjusting to current adventures...", "red");
-    if(turnsToAdventure > my_adventures()) turnsToAdventure = my_adventures();
-
+    if(turnsToAdventure > my_adventures()) {
+        print("You don't have that many adventures. Adjusting to current adventures...", "red");
+        turnsToAdventure = my_adventures();
+    }
     # Now the adventure loop. This will repeat as long as there are adventures remaining.
     while( my_adventures() > 0 && (turnsToAdventure-adventureCounter) > 0 ) {
         # first, do one adventure at low ml then run away. This will maximize the turns of covered in slime.
@@ -88,7 +90,7 @@ void main (int turnsToAdventure) {
         }
         # Now we boost ML to get ready for the ML fights
         cli_execute("outfit +slime"); 
-        cli_execute("mood slimehatesit");
+        #cli_execute("mood slimehatesit");
         if(canadia_available()) {
             change_mcd(11);
         } else {

@@ -1,6 +1,13 @@
 # Script to manage my pulls in an ascension
 # TODO helper function to pull, or purchase and pull if needed
 
+void pull_out(item object) {
+    # TODO check amount in storage
+    # if there isn't one, purchase from the mall
+    # then pull
+    # For some items you'll need to make sure they are in-season
+}
+
 void main() {
     # 4 Bat hole 
     ## 3 sonar-in-a-biscuit
@@ -118,6 +125,7 @@ void main() {
     switch (get_property("questL10Garbage")) {
         case "unstarted":
         case "started":
+            # TODO this doesn't need to be pulled in Ed the undying. Also this shouldn't run until after the boss bat quest.
             if(item_amount($item[enchanted bean]) < 1) {
                 take_storage($item[enchanted bean], 1);
                 print("Pulled enchanted bean", "green");
@@ -194,12 +202,12 @@ void main() {
         case "started":
         case "step1":
             if(item_amount($item[Lynyrdskin Breeches]) < 1) {
-                take_storage($item[Lynyrdskin Tunic], 1);
-                print("Pulled Lynyrdskin Tunic", "green");
+                take_storage($item[Lynyrdskin Breeches], 1);
+                print("Pulled Lynyrdskin Breeches", "green");
             }
             if(item_amount($item[Lynyrdskin Cap]) < 1) {
-                take_storage($item[Lynyrdskin Tunic], 1);
-                print("Pulled Lynyrdskin Tunic", "green");
+                take_storage($item[Lynyrdskin Cap], 1);
+                print("Pulled Lynyrdskin Cap", "green");
             }
             if(item_amount($item[Lynyrdskin Tunic]) < 1) {
                 take_storage($item[Lynyrdskin Tunic], 1);
@@ -215,12 +223,14 @@ void main() {
     }
 
     # Palindome
+    # TODO add disposable camera, but only after the haunted bedroom.
     switch (get_property("questL11Palindome")) {
         case "unstarted":
         case "started":
         case "step1":
         case "step2":
         case "step3":
+        # TODO ed the undying does not need this
             if(item_amount($item[wet stew]) < 1) {
                 take_storage($item[wet stew], 1);
                 print("Pulled wet stew", "green");

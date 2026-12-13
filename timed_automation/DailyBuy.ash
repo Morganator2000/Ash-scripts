@@ -19,12 +19,19 @@ void main() {
         // $item[stinky hi mein], 
         // $item[sleazy hi mein],
         // $item[spooky hi mein],
-        // $item[mini kiwi],
+        $item[mini kiwi],
+        $item[mini kiwi aioli],
         // $item[scrumptious reagent],
         // $item[Yeast of Boris],
         // $item[Vegetable of Jarlsberg],
-        // $item[St. Sneaky Pete's Whey]
-        $item[Milk of Magnesium]
+        // $item[St. Sneaky Pete's Whey],
+        $item[Milk of Magnesium],
+        $item[chocolate disco ball],
+        $item[chocolate pasta spoon],
+        $item[chocolate saucepan],
+        $item[chocolate seal-clubbing club],
+        $item[chocolate stolen accordion],
+        $item[chocolate turtle totem]
     };
     # TODO make sure this checks the currect price
     foreach i, it in daily_buys {

@@ -31,7 +31,8 @@ void main() {
         $item[chocolate saucepan],
         $item[chocolate seal-clubbing club],
         $item[chocolate stolen accordion],
-        $item[chocolate turtle totem]
+        $item[chocolate turtle totem],
+        $item[post-holiday sale coupon]
     };
     # TODO make sure this checks the currect price
     foreach i, it in daily_buys {

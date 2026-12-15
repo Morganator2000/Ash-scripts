@@ -1,5 +1,6 @@
 # Track the relevant loot from the Skeleton of Crimbo Past
 # TODO today's item and knucklebone cost
+# Last update:
 
 void print_item(string it) {
     item thing = to_item(it);
@@ -35,6 +36,7 @@ void main() {
     print_html("<font size=6><font color=000000>Very Useful Items</font></font>");
     print_item("BittyCar HotCar");
     print_item("candy egg deviler");
+    print_item("carnivorous potted plant");
     print_item("ChibiBuddy™ (off)");
     print_item("ChibiBuddy™ (on)");
     print_item("deluxe fax machine");
@@ -47,6 +49,7 @@ void main() {
     print_item("Jackass Plumber home game");
     print_item("Lil' Snowball Factory");
     print_item("portable steam unit");
+    print_item("string of Crimbo lights");
     print_item("tiny plastic sword");
     print_item("Trivial Avocations board game");
     print();
@@ -139,6 +142,8 @@ void main() {
     print_item("The Journal of Mime Science Vol. 6");
     print_item("The Journal of Mime Science Vol. 6 (used)");
     print_skill("Quiet Desperation");
+    print_item("Lump-Stacking for Beginners");
+    print_skill("Stack Lumps");
 
     print();
     print_html("<font size=6><font color=000000>Outfit Pieces</font></font>");
@@ -158,10 +163,11 @@ void main() {
     print();
     print_item("cheerful Crimbo sweater");
     print_item("cheerful pajama pants");
-    print("As of 2026-10-22, the antler hat has not been sold by the skeleton");
+    print("As of 2026-12-15, the antler hat has not been sold by the skeleton");
     print();
+    print_item("brainwave-controlled unicorn horn");
     print_item("electronic dulcimer pants");
-    print("As of 2026-10-22, the brainwave-controlled unicorn horn and Frown Exerciser have not been sold by the skeleton");
+    print("As of 2026-12-15, the Frown Exerciser has not been sold by the skeleton");
     print();
     print_item("paperclip");
     print_item("paperclip-on tie");
@@ -202,10 +208,12 @@ void main() {
     print();
     print_html("<font size=6><font color=000000>Not as useful equipment</font></font>");
     print_item("cheap elven gloves");
+    print_item("Crimbo ukulele");
     print_item("Crimbuccaneer squirtblunderbuss");
     print_item("crystal belt buckle");
     print_item("cyborg stompin' boot");
     print_item("depleted Crimbonium football helmet");
+    print_item("deck of tropical cards");
     print_item("Elf Guard safety bear");
     print_item("Elf Guard squirtgun");
     print_item("elven socks");
@@ -224,6 +232,7 @@ void main() {
     print_item("roboduck-on-a-string");
     print_item("saffron antaravasaka");
     print_item("Satan hat");
+    print_item("set of jacks");
     print_item("stuffed kraken");
     print_item("tinsel orb");
 
@@ -244,9 +253,12 @@ void main() {
     print_item("Crimbo Factory surprise box");
     print_item("Crimbo salad");
     print_item("Crimboysters Rockefeller");
+    print_item("Crimbuccaneer tattoo gift certificate");
     print_item("drive-thru burger");
+    print_item("Elf Guard temporary (permanent) tattoo");
     print_item("elven moonshine");
     print_item("fitness wristband");
+    print_item("flour cookie");
     print_item("Fuzzby");
     print_item("industrially-crushed ice");
     print_item("laser-broiled pear");
@@ -256,6 +268,4 @@ void main() {
     print_item("stuffed doppelshifter");
     print_item("stuffed gray blob");
     print_item("Uncle Greenspan's Bathroom Finance Guide");
-
-    print(get_clan_lounge());
 }

@@ -180,7 +180,7 @@ string get_demon_loot_table() {
     demon_table += "<th style='padding: 6px; text-align: left; border: 1px solid #444;'>Item</th>";
     demon_table += "<th style='padding: 6px; text-align: right; border: 1px solid #444;'>Quantity</th>";
     demon_table += "<th style='padding: 6px; text-align: right; border: 1px solid #444;'>Mall Price (meat)</th>";
-    demon_table += "<th style='padding: 6px; text-align: right; border: 1px solid #444;'>Location</th>";
+    demon_table += "<th style='padding: 6px; text-align: right; border: 1px solid #444;'><center>Location</center></th>";
     demon_table += "</tr>";
 
     boolean alt_row = false;

@@ -53,38 +53,44 @@ string get_store_table() {
         # Costs diamonds
         $item[torment jacks],
         $item[deviled ham],
-        // $item[],
-        // $item[Grimoire of Greed],
+        $item[familiar shackle],
+        $item[Grimoire of Greed],
+        $item[Grimoire of Greed (used)],
         // $item[],
         # costs rubies
         $item[smoldering fireball],
         $item[chicken vapor],
-        // $item[charred marionette],
-        // $item[Grimoire of Lust],
+        $item[charred marionette],
+        $item[Grimoire of Lust],
+        $item[Grimoire of Lust (used)],
         // $item[flame-broiled sinner],
         # costs sapphires
         $item[ice-cold bath bomb],
         $item[bloodsicle],
-        // $item[snow devil],
-        // $item[Grimoire of Pride],
+        $item[snow devil],
+        $item[Grimoire of Pride],
+        $item[Grimoire of Pride (used)],
         // $item[flash-frozen sinner],
         # costs emeralds
         $item[can of Stinky String],
         $item[bottle of Lacryma Diaboli],
-        // $item[Emetize-Me Emily],
-        // $item[Grimoire of Sloth],
+        $item[Emetize-Me Emily],
+        $item[Grimoire of Sloth],
+        $item[Grimoire of Sloth (used)],
         // $item[bile-drowned sinner],
         # costs hematites
         $item[cursed top],
         $item[absent turkey],
-        // $item[Madness Ball],
-        // $item[Grimoire of Envy],
+        $item[Madness Ball],
+        $item[Grimoire of Envy],
+        $item[Grimoire of Envy (used)],
         // $item[oblivion-haunted sinner],
         # costs amethysts
         $item[slimy hand],
         $item[virgin sex on the beach],
-        // $item[crusty sock monkey],
-        // $item[Grimoire of Gluttony],
+        $item[crusty sock monkey],
+        $item[Grimoire of Gluttony],
+        $item[Grimoire of Gluttony (used)],
         // $item[lard-bound sinner]
     };
 
@@ -172,7 +178,7 @@ string get_demon_loot_table() {
     }
 
     # sort alphabetically by location
-    sort demon_items by value.location;
+    sort demon_items by -value.mall_price;
 
     # Make a table for the demon items
     string demon_table = "<table style='border: 1px solid #444; border-collapse: collapse; font-family: sans-serif;'>";
@@ -209,15 +215,26 @@ string get_demon_loot_table() {
 string get_everything_else() {
     item[int] loot_list = {
         $item[Crimbonium Pickaxe],
-        $item[Lilith's pudding],
         $item[Shard of Helletite],
+        $item[Helletite choker],
+        $item[Helletite earrings],
+        $item[Helletite ring],
         $item[single pomegranate seed],
         $item[shot of pomegranate schnapps],
-        $item[Helletite earrings],
         $item[infernal jigsaw puzzle piece],
+        $item[Hellbarf belt buckle],
+        $item[Hellflame belt buckle],
+        $item[Hellforged belt buckle],
+        $item[Hellfrost belt buckle],
         $item[Hellscream belt buckle],
-        //$item[Crown of Hell],
-        $item[Proclamation of Hell's Foulest Pits]
+        $item[Hellsmut belt buckle],
+        $item[Crown of Hell],
+        $item[Proclamation of Hell's Bleakest Expanses],
+        $item[Proclamation of Hell's Depraved Depths],
+        $item[Proclamation of Hell's Foulest Pits],
+        $item[Proclamation of Hell's Frigid Wastes],
+        $item[Proclamation of Hell's Toasty Fire],
+        $item[Lilith's pudding]
     };
 
     string table = "<table style='border: 1px solid #444; border-collapse: collapse; font-family: sans-serif;'>";
